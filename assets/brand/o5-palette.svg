@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 170" role="img" aria-label="물감 팔레트"><defs><filter id="sh" x="-40%" y="-40%" width="180%" height="190%"><feGaussianBlur stdDeviation="6"/></filter>
+<radialGradient id="wd" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#ffe0b0"/><stop offset=".6" stop-color="#e8a35c"/><stop offset="1" stop-color="#b8702c"/></radialGradient></defs>
+<ellipse cx="105" cy="156" rx="84" ry="9" fill="#0a1660" opacity=".3" filter="url(#sh)"/>
+<path d="M100 20 C160 16 202 50 196 92 C190 130 140 148 104 140 C84 136 86 116 70 112 C52 108 40 126 24 116 C8 104 12 66 34 44 C52 28 76 22 100 20 Z" fill="#b8702c" transform="translate(0 6)"/>
+<path d="M100 20 C160 16 202 50 196 92 C190 130 140 148 104 140 C84 136 86 116 70 112 C52 108 40 126 24 116 C8 104 12 66 34 44 C52 28 76 22 100 20 Z" fill="url(#wd)"/>
+<ellipse cx="62" cy="80" rx="14" ry="11" fill="#7a4a1c" opacity=".55"/>
+<circle cx="94" cy="50" r="15" fill="#2f6bff"/><circle cx="138" cy="48" r="15" fill="#f2453a"/><circle cx="170" cy="78" r="15" fill="#ffcb2f"/><circle cx="150" cy="112" r="15" fill="#4cc25c"/>
+<circle cx="90" cy="45" r="4" fill="#fff" opacity=".6"/><circle cx="134" cy="43" r="4" fill="#fff" opacity=".6"/><circle cx="166" cy="73" r="4" fill="#fff" opacity=".6"/><circle cx="146" cy="107" r="4" fill="#fff" opacity=".6"/></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" role="img" aria-label="영화 클래퍼보드"><defs><filter id="sh" x="-40%" y="-40%" width="180%" height="190%"><feGaussianBlur stdDeviation="6"/></filter>
+<linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3756"/><stop offset="1" stop-color="#16142a"/></linearGradient>
+<clipPath id="tb"><rect x="0" y="0" width="170" height="30" rx="7"/></clipPath><clipPath id="bb"><rect x="0" y="0" width="170" height="28" rx="6"/></clipPath></defs>
+<ellipse cx="100" cy="176" rx="78" ry="9" fill="#0a1660" opacity=".3" filter="url(#sh)"/>
+<rect x="16" y="66" width="170" height="100" rx="14" fill="url(#bd)"/>
+<g transform="translate(16 62)"><g clip-path="url(#bb)"><rect width="170" height="28" fill="#24223a"/><path d="M20 0 L40 0 L26 30 L6 30 Z" fill="#ffffff"/><path d="M54 0 L74 0 L60 30 L40 30 Z" fill="#ffffff"/><path d="M88 0 L108 0 L94 30 L74 30 Z" fill="#ffffff"/><path d="M122 0 L142 0 L128 30 L108 30 Z" fill="#ffffff"/><path d="M156 0 L176 0 L162 30 L142 30 Z" fill="#ffffff"/></g></g>
+<g transform="translate(18 52) rotate(-16)"><g clip-path="url(#tb)"><rect width="170" height="30" fill="#24223a"/><path d="M20 0 L40 0 L26 30 L6 30 Z" fill="#ffffff"/><path d="M54 0 L74 0 L60 30 L40 30 Z" fill="#ffffff"/><path d="M88 0 L108 0 L94 30 L74 30 Z" fill="#ffffff"/><path d="M122 0 L142 0 L128 30 L108 30 Z" fill="#ffffff"/><path d="M156 0 L176 0 L162 30 L142 30 Z" fill="#ffffff"/></g></g>
+<circle cx="24" cy="60" r="7" fill="#c9cde0"/>
+<rect x="36" y="104" width="96" height="9" rx="4.5" fill="#5d5a80"/><rect x="36" y="124" width="64" height="9" rx="4.5" fill="#5d5a80"/></svg>
