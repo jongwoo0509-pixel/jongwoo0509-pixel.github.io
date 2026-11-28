@@ -12,7 +12,7 @@
 <meta property="og:title" content="청보리 | 경주에 할 거 없다며? 같이 하면 생겨">
 <meta property="og:description" content="경주 2030 청년 동아리 · 독서, 영화, 토익, 일본어, 원데이클래스. 혼자 신청해도 괜찮아요.">
 <meta property="og:url" content="https://jongwoo0509-pixel.github.io/">
-<meta property="og:image" content="https://jongwoo0509-pixel.github.io/og-image.png?v=2">
+<meta property="og:image" content="https://jongwoo0509-pixel.github.io/og-image.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="청보리 - 경주에 할 거 없다며? 같이 하면 생겨">
@@ -24,7 +24,7 @@
 <meta name="naver-site-verification" content="2602be9134d13bae8747e35f52ae5943e65a7dd8">
 <meta name="google-site-verification" content="ZmcvhE0tPb8OKOu7-5-EKNouzN9nqCiUw2VGuB4x1zs">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"청보리","alternateName":"Cheongbori · Youth Branding & Culture Network","url":"https://jongwoo0509-pixel.github.io/","logo":"https://jongwoo0509-pixel.github.io/apple-touch-icon.png","description":"경주 2030 청년 비영리 단체. 독서·영화·토익·일본어·원데이클래스 동아리와 경주 로컬 문화 행사를 운영해요.","address":{"@type":"PostalAddress","addressLocality":"경주시","addressRegion":"경상북도","addressCountry":"KR"},"email":"jongwoo0509@gmail.com"}</script>
-<meta name="theme-color" content="#2f5bff">
+<meta name="theme-color" content="#c9dcec">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Gowun+Batang:wght@700&family=Gasoek+One&family=Unbounded:wght@600;800&family=Gothic+A1:wght@400;500;700;800;900&family=Gaegu:wght@700&display=swap">
@@ -730,17 +730,66 @@ body::before{background:#d6ecff}
 .fall.winter i{background:#fff;border-radius:50%;width:8px;height:8px;box-shadow:0 0 6px rgba(255,255,255,.8)}
 @keyframes fall{to{transform:translate(var(--dx),110vh) rotate(540deg)}}
 @media (prefers-reduced-motion:reduce){.fall{display:none}}
+
+/* ===== 크리스마스 겨울 ===== */
+:root{--dan-r:#c8323a;--dan-g:#1f5a43;--dan-y:#d4a546;--xmas-r:#c8323a;--xmas-g:#1f5a43;--bg:#f7f4ee}
+body::before{background:#c9dcec}
+.top.on-hero{background:rgba(201,220,236,.9)}
+.top.on-hero .top-cta,.btn-hero,.btn-pri,.cf-sec .cf-cap .btn{background:var(--xmas-r)}
+.top.on-hero .top-cta:hover,.btn-hero:hover,.btn-pri:hover{background:#a8242c}
+.hero{background:radial-gradient(40% 40% at 76% 38%,rgba(255,255,255,.75),rgba(255,255,255,0) 70%),linear-gradient(180deg,#c9dcec 0%,#dfeaf4 40%,#eef3f7 72%,#f7f4ee 100%)}
+.hero::before{display:none}
+.hero-grid{padding-bottom:clamp(96px,10vw,124px)}
+.hero h1 em{background:var(--xmas-r);color:#fff;box-shadow:0 .1em 0 #8f1c24,0 16px 30px rgba(140,30,40,.25)}
+.hero h1 em::after{background:#fff}
+.hero-tag{color:var(--xmas-g)}
+.safe svg{color:var(--xmas-r)}
+.stats{background:rgba(255,255,255,.7)}
+.stage .st-glow{background:radial-gradient(circle,#ffffff 0,rgba(255,255,255,.85) 36%,rgba(255,255,255,.3) 58%,rgba(255,255,255,0) 70%)}
+.stage .st-ring{border-color:rgba(31,90,67,.25)}
+.stage .st-floor{left:2%;right:0;bottom:-2%;height:16%;border-radius:50%;background:radial-gradient(closest-side,#fff,rgba(255,255,255,.85) 60%,rgba(255,255,255,0));filter:none}
+.sp1,.sp2,.sp3{fill:#fff;filter:drop-shadow(0 0 4px rgba(120,150,190,.6))}
+.chip-a{background:#fff;color:var(--xmas-g);border:1px solid rgba(31,90,67,.18)}
+.chip-b{background:var(--xmas-g);color:#fff}
+.bubble i:nth-child(1){background:var(--xmas-r)!important}.bubble i:nth-child(2){background:var(--dan-y)!important}.bubble i:nth-child(3){background:var(--xmas-g)!important}
+.spin .core{fill:var(--xmas-r)}
+.hero-note{color:var(--xmas-r)}
+.ticker{background:var(--xmas-g);color:#f3efe4}
+.ticker-in i{color:#fff;font-size:12px}
+.label{color:var(--xmas-r)}
+.cf-sec .label,.walk .head .hand{color:var(--xmas-r)}
+.cf-sec{background:linear-gradient(180deg,#f7f4ee 0%,#eef3f7 100%)}
+.cf-sec .cf-dots i.on{background:var(--xmas-r)}
+.snowbank{position:absolute;left:-5%;right:-5%;bottom:-40px;z-index:2;height:110px;border-radius:50% 50% 0 0/60% 60% 0 0;background:linear-gradient(180deg,#fff,#f4f7fa);box-shadow:0 -10px 30px rgba(120,150,190,.18)}
+.peek{bottom:30px}
+.walk{background:#fbf9f4}
+.spot{border-top:4px solid var(--c)}
+.spot>div{padding:24px 22px 26px}
+.spot h3{font-size:24px}
+.week-sec{background:var(--bg)}
+.day.today{box-shadow:inset 0 3px 0 var(--xmas-r)}
+.day.today h3::after{background:var(--xmas-r)}
+.steps::after{background:linear-gradient(90deg,var(--xmas-r) 0 50%,var(--xmas-g) 50%)}
+.about-card::after{background:linear-gradient(90deg,var(--xmas-r) 0 33%,#fff 33% 36%,var(--xmas-g) 36% 66%,#fff 66% 69%,var(--dan-y) 69%)}
+.foot{background:#173b2d;padding-top:64px}
+.foot-sky{display:none}
+.foot-big{-webkit-text-stroke:1px rgba(255,255,255,.16)}
+/* 눈 */
+.fall{position:fixed;inset:0;z-index:45}
+.fall.winter i{background:#fff;border-radius:50%;width:7px;height:7px;opacity:.95;box-shadow:0 0 3px rgba(90,120,160,.55)}
+@keyframes fall{to{transform:translate(var(--dx),105vh)}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="sky" viewBox="0 0 1440 230" preserveAspectRatio="xMidYMax slice"><path class="k-hill1" d="M0,230V112Q160,52 360,96T760,70T1150,86T1440,74V230Z"/><path class="k-hill2" d="M0,230V150Q240,108 520,140T1040,128T1440,140V230Z"/><path class="k-mound" d="M350,230A120,62 0 0 1 590,230Z"/><path class="k-mound2" d="M510,230A90,46 0 0 1 690,230Z"/><path class="k-mound" d="M860,230A140,70 0 0 1 1140,230Z"/><path class="k-mound2" d="M1100,230A80,40 0 0 1 1260,230Z"/><circle class="k-tree2" cx="300" cy="188" r="24"/><path class="k-wood" d="M298,208h4V230h-4Z"/><circle class="k-tree" cx="700" cy="190" r="22"/><path class="k-wood" d="M698,208h4V230h-4Z"/><circle class="k-tree2" cx="1300" cy="182" r="30"/><path class="k-wood" d="M1298,208h4V230h-4Z"/><circle class="k-tree" cx="80" cy="192" r="20"/><path class="k-wood" d="M78,208h4V230h-4Z"/><path class="k-stone" d="M377,230C383,170 400,120 398,90L396,80H434L432,90C430,120 447,170 453,230Z"/><path class="k-stone2" d="M375.0,218H455.0v2.5H375.0Z"/><path class="k-stone2" d="M377.2,202H452.8v2.5H377.2Z"/><path class="k-stone2" d="M379.4,186H450.6v2.5H379.4Z"/><path class="k-stone2" d="M381.6,170H448.4v2.5H381.6Z"/><path class="k-stone2" d="M383.8,154H446.2v2.5H383.8Z"/><path class="k-stone2" d="M386.0,138H444.0v2.5H386.0Z"/><path class="k-stone2" d="M388.2,122H441.8v2.5H388.2Z"/><path class="k-stone2" d="M390.4,106H439.6v2.5H390.4Z"/><path class="k-stone2" d="M392,66H438V80H392Z"/><rect class="k-dark" x="408" y="130" width="14" height="16" rx="2"/><path class="k-pag" d="M838,230V214H902V230ZM836.0,214V190H904.0V214ZM820.0,190Q870,186 920.0,190L912.0,181H828.0ZM847.0,181V160H893.0V181ZM831.0,160Q870,156 909.0,160L901.0,151H839.0ZM858.0,151V133H882.0V151ZM842.0,133Q870,129 898.0,133L890.0,124H850.0ZM868,124V96H872V124Z"/><path class="k-wall" d="M52.0,160H208.0V230H52.0Z"/><rect class="k-win" x="63.4" y="176" width="29.1" height="36" rx="1.5"/><rect class="k-win" x="115.4" y="176" width="29.1" height="36" rx="1.5"/><rect class="k-win" x="167.4" y="176" width="29.1" height="36" rx="1.5"/><path class="k-wood" d="M49.5,160h5V230h-5ZM101.5,160h5V230h-5ZM153.5,160h5V230h-5ZM205.5,160h5V230h-5ZM52.0,160H208.0v7H52.0Z"/><path class="k-roof" d="M0,146Q20.8,162 46.8,160L213.2,160Q239.2,162 260,146Q234.0,152 202.8,133.6L182.0,112L78.0,112L57.2,133.6Q26.0,152 0,146Z"/><path class="k-ridge" d="M72.8,109H187.2v5H72.8Z"/><path class="k-wall" d="M1176.0,150H1374.0V230H1176.0Z"/><rect class="k-win" x="1186.9" y="166" width="27.7" height="46" rx="1.5"/><rect class="k-win" x="1236.4" y="166" width="27.7" height="46" rx="1.5"/><rect class="k-win" x="1285.9" y="166" width="27.7" height="46" rx="1.5"/><rect class="k-win" x="1335.4" y="166" width="27.7" height="46" rx="1.5"/><path class="k-wood" d="M1173.5,150h5V230h-5ZM1223.0,150h5V230h-5ZM1272.5,150h5V230h-5ZM1322.0,150h5V230h-5ZM1371.5,150h5V230h-5ZM1176.0,150H1374.0v7H1176.0Z"/><path class="k-roof" d="M1110,136Q1136.4,152 1169.4,150L1380.6,150Q1413.6,152 1440,136Q1407.0,142 1367.4,120.3L1341.0,96L1209.0,96L1182.6,120.3Q1143.0,142 1110,136Z"/><path class="k-ridge" d="M1202.4,93H1347.6v5H1202.4Z"/><path class="k-wall" d="M610.0,176H760.0V230H610.0Z"/><rect class="k-win" x="621.0" y="192" width="28.0" height="20" rx="1.5"/><rect class="k-win" x="671.0" y="192" width="28.0" height="20" rx="1.5"/><rect class="k-win" x="721.0" y="192" width="28.0" height="20" rx="1.5"/><path class="k-wood" d="M607.5,176h5V230h-5ZM657.5,176h5V230h-5ZM707.5,176h5V230h-5ZM757.5,176h5V230h-5ZM610.0,176H760.0v7H610.0Z"/><path class="k-roof" d="M560,162Q580.0,178 605.0,176L765.0,176Q790.0,178 810,162Q785.0,168 755.0,154.0L735.0,136L635.0,136L615.0,154.0Q585.0,168 560,162Z"/><path class="k-ridge" d="M630.0,133H740.0v5H630.0Z"/><path class="k-ground" d="M0,220Q360,212 720,220T1440,220V230H0Z"/></symbol>
+
   <symbol id="star" viewBox="0 0 24 24"><path d="M12 1Q13.6 10.4 23 12 13.6 13.6 12 23 10.4 13.6 1 12 10.4 10.4 12 1Z"/></symbol>
   <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="scribble" viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M3 14C40 6 80 4 120 8s60 6 77 2"/></symbol>
 </svg>
 
 <a class="skip" href="#main">본문 바로가기</a>
+<div class="fall" id="fall" aria-hidden="true"></div>
 <div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="top on-hero" id="topbar">
@@ -775,8 +824,8 @@ body::before{background:#d6ecff}
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <div class="spin" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="circ" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><g class="ring"><text><textPath href="#circ">GYEONGJU · 2030 · YOUTH · CLUB ·</textPath></text></g><path class="core" d="M50 34Q52 48 66 50 52 52 50 66 48 52 34 50 48 48 50 34Z"/></svg></div>
-      <p class="hero-tag"><svg aria-hidden="true" fill="#ffe14d"><use href="#star"/></svg>GYEONGJU YOUTH CULTURE · 경주 청년 문화</p>
+      <div class="spin" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="circ" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><g class="ring"><text><textPath href="#circ">MERRY CHRISTMAS · GYEONGJU ·</textPath></text></g><path class="core" d="M50 34Q52 48 66 50 52 52 50 66 48 52 34 50 48 48 50 34Z"/></svg></div>
+      <p class="hero-tag"><svg aria-hidden="true" fill="#ffe14d"><use href="#star"/></svg>WINTER IN GYEONGJU · 경주의 겨울</p>
       <h1>경주에 할 거<br>없다며?<br><em>같이 하면 생겨<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14C40 6 80 4 120 8s60 6 77 2"/></svg></em></h1>
       <p class="hero-note" aria-hidden="true"><svg viewBox="0 0 44 38"><path d="M40 6C28 4 12 12 7 30"/><path d="M2 22l5 9 8-5"/></svg>혼자 와도 괜찮아요</p>
       <p class="hero-p">책 읽고, 영화 보고, 토익이랑 일본어 공부하고, 주말엔 원데이클래스. 경주 청년들이 직접 여는 동아리와 팝업이에요.</p>
@@ -802,14 +851,14 @@ body::before{background:#d6ecff}
       <span class="st-ring" aria-hidden="true"></span>
       <img class="st-ghost" src="assets/brand/s1-eight-white.svg" width="160" height="252" alt="">
       <span class="st-floor" aria-hidden="true"></span>
-      <img class="ch5 bob d1" src="assets/brand/c5-green.svg" width="400" height="440" alt="">
-      <img class="ch6 bob d3" src="assets/brand/c6-orange.svg" width="400" height="440" alt="">
-      <img class="ch3 bob d2" src="assets/brand/c3-purple.svg" width="400" height="440" alt="">
-      <img class="ch8 bob d4" src="assets/brand/c8-navy.svg" width="400" height="440" alt="">
-      <img class="ch4 bob d1" src="assets/brand/c4-sun.svg" width="400" height="440" alt="">
-      <img class="ch2 bob d2" src="assets/brand/c2-yellow.svg" width="400" height="440" alt="">
-      <img class="ch7 bob d3" src="assets/brand/c7-red.svg" width="400" height="440" alt="">
-      <img class="ch1 bob" src="assets/brand/c1-blue.svg" width="400" height="440" alt="" fetchpriority="high">
+      <img class="ch5 bob d1" src="assets/brand/xmas/c5-green.svg" width="400" height="440" alt="">
+      <img class="ch6 bob d3" src="assets/brand/xmas/c6-orange.svg" width="400" height="440" alt="">
+      <img class="ch3 bob d2" src="assets/brand/xmas/c3-purple.svg" width="400" height="440" alt="">
+      <img class="ch8 bob d4" src="assets/brand/xmas/c8-navy.svg" width="400" height="440" alt="">
+      <img class="ch4 bob d1" src="assets/brand/xmas/c4-sun.svg" width="400" height="440" alt="">
+      <img class="ch2 bob d2" src="assets/brand/xmas/c2-yellow.svg" width="400" height="440" alt="">
+      <img class="ch7 bob d3" src="assets/brand/xmas/c7-red.svg" width="400" height="440" alt="">
+      <img class="ch1 bob" src="assets/brand/xmas/c1-blue.svg" width="400" height="440" alt="" fetchpriority="high">
       <img class="ob2 drift" src="assets/brand/o2-clapper.svg" width="200" height="190" alt="">
       <img class="ob4 drift d1" src="assets/brand/o4-650.svg" width="180" height="190" alt="">
       <img class="ob3 drift d2" src="assets/brand/o3-jp.svg" width="170" height="180" alt="">
@@ -818,17 +867,15 @@ body::before{background:#d6ecff}
       <svg class="spark sp1" aria-hidden="true"><use href="#star"/></svg>
       <svg class="spark sp2" aria-hidden="true"><use href="#star"/></svg>
       <svg class="spark sp3" aria-hidden="true"><use href="#star"/></svg>
-      <span class="chip-s chip-a drift d1" aria-hidden="true">초보 환영</span>
+      <span class="chip-s chip-a drift d1" aria-hidden="true">겨울에도 모여요</span>
       <span class="chip-s chip-b drift d3" aria-hidden="true">2030 경주 청년</span>
       <p class="bubble drift d2" aria-hidden="true"><i style="background:#2f6bff"></i><i style="background:#ffcb2f"></i><i style="background:#f2453a"></i><b>동아리 신청 받는 중</b></p>
     </div>
   </div>
-  <div class="fall" id="fall" aria-hidden="true"></div>
-  <div class="skyline" aria-hidden="true"><svg><use href="#sky"/></svg></div>
   <div class="ticker" aria-hidden="true">
     <div class="ticker-in">
-      <span>책갈피 · 화·금 19:00</span><i>✦</i><span>필름어스 · 주 1~2회</span><i>✦</i><span>경주 650 토익맛집 · 월·목 18:00</span><i>✦</i><span>일본어 스터디 · 초보 환영</span><i>✦</i><span>원데이클래스 탐방 · NEW</span><i>✦</i>
-      <span>책갈피 · 화·금 19:00</span><i>✦</i><span>필름어스 · 주 1~2회</span><i>✦</i><span>경주 650 토익맛집 · 월·목 18:00</span><i>✦</i><span>일본어 스터디 · 초보 환영</span><i>✦</i><span>원데이클래스 탐방 · NEW</span><i>✦</i>
+      <span>책갈피 · 화·금 19:00</span><i>✻</i><span>필름어스 · 주 1~2회</span><i>✻</i><span>경주 650 토익맛집 · 월·목 18:00</span><i>✻</i><span>일본어 스터디 · 초보 환영</span><i>✻</i><span>원데이클래스 탐방 · NEW</span><i>✻</i>
+      <span>책갈피 · 화·금 19:00</span><i>✻</i><span>필름어스 · 주 1~2회</span><i>✻</i><span>경주 650 토익맛집 · 월·목 18:00</span><i>✻</i><span>일본어 스터디 · 초보 환영</span><i>✻</i><span>원데이클래스 탐방 · NEW</span><i>✻</i>
     </div>
   </div>
 </section>
@@ -854,7 +901,7 @@ body::before{background:#d6ecff}
     </div>
     <div class="wrap">
       <div class="cf-cap" aria-live="polite">
-        <div class="buddy" aria-hidden="true"><img id="buddyImg" src="assets/brand/c6-orange.svg" width="400" height="440" alt=""><p id="buddySay"></p></div>
+        <div class="buddy" aria-hidden="true"><img id="buddyImg" src="assets/brand/xmas/c6-orange.svg" width="400" height="440" alt=""><p id="buddySay"></p></div>
         <small id="cfSub"></small>
         <b id="cfTitle"></b>
         <span id="cfInfo"></span>
@@ -864,14 +911,14 @@ body::before{background:#d6ecff}
       <div class="cf-dots" id="cfDots" aria-hidden="true"></div>
     </div>
   </div>
-  <div class="wall" aria-hidden="true"></div>
+  <div class="snowbank" aria-hidden="true"></div>
   <div class="peek" aria-hidden="true">
-    <img src="assets/brand/c8-navy.svg" width="400" height="440" alt="" style="--i:0">
-    <img src="assets/brand/c2-yellow.svg" width="400" height="440" alt="" style="--i:1">
-    <img src="assets/brand/c5-green.svg" width="400" height="440" alt="" style="--i:2">
-    <img src="assets/brand/c4-sun.svg" width="400" height="440" alt="" style="--i:3">
-    <img src="assets/brand/c7-red.svg" width="400" height="440" alt="" style="--i:4">
-    <img src="assets/brand/c3-purple.svg" width="400" height="440" alt="" style="--i:5">
+    <img src="assets/brand/xmas/c8-navy.svg" width="400" height="440" alt="" style="--i:0">
+    <img src="assets/brand/xmas/c2-yellow.svg" width="400" height="440" alt="" style="--i:1">
+    <img src="assets/brand/xmas/c5-green.svg" width="400" height="440" alt="" style="--i:2">
+    <img src="assets/brand/xmas/c4-sun.svg" width="400" height="440" alt="" style="--i:3">
+    <img src="assets/brand/xmas/c7-red.svg" width="400" height="440" alt="" style="--i:4">
+    <img src="assets/brand/xmas/c3-purple.svg" width="400" height="440" alt="" style="--i:5">
   </div>
 </section>
 
@@ -1024,7 +1071,6 @@ body::before{background:#d6ecff}
 </section>
 
 <section class="sec walk" id="walk">
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6ecff"/><stop offset="1" stop-color="#fff3e2"/></linearGradient><linearGradient id="gdusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b4fa8"/><stop offset=".6" stop-color="#f0a07a"/><stop offset="1" stop-color="#ffd8a8"/></linearGradient></defs></svg>
   <div class="wrap">
     <div class="head rv">
       <div>
@@ -1034,11 +1080,11 @@ body::before{background:#d6ecff}
       </div>
       <p class="hand">오늘은 어디로 걸어 볼까?</p>
     </div>
-    <ul class="spots"><li class="spot rv" style="--c:#f3a6c8"><svg viewBox="0 0 240 150" role="img" aria-label="대릉원 돌담길 그림"><rect width="240" height="150" fill="url(#gsky)"/><path d="M-10 128A70 40 0 0 1 130 128Z" fill="#94c49a"/><path d="M90 128A80 48 0 0 1 250 128Z" fill="#a9d1a9"/><path d="M118 128V92" stroke="#7a5a3c" stroke-width="5"/><circle cx="118" cy="78" r="20" fill="#fff"/><circle cx="106" cy="86" r="12" fill="#fde8ef"/><circle cx="130" cy="84" r="12" fill="#fff4f7"/><circle cx="118" cy="66" r="10" fill="#fde8ef"/><rect x="0" y="118" width="240" height="14" fill="#e9dcc2"/><path d="M0 114h240v6H0z" fill="#55627a"/><circle cx="4" cy="114" r="3" fill="#6b7790"/><circle cx="13" cy="114" r="3" fill="#6b7790"/><circle cx="22" cy="114" r="3" fill="#6b7790"/><circle cx="31" cy="114" r="3" fill="#6b7790"/><circle cx="40" cy="114" r="3" fill="#6b7790"/><circle cx="49" cy="114" r="3" fill="#6b7790"/><circle cx="58" cy="114" r="3" fill="#6b7790"/><circle cx="67" cy="114" r="3" fill="#6b7790"/><circle cx="76" cy="114" r="3" fill="#6b7790"/><circle cx="85" cy="114" r="3" fill="#6b7790"/><circle cx="94" cy="114" r="3" fill="#6b7790"/><circle cx="103" cy="114" r="3" fill="#6b7790"/><circle cx="112" cy="114" r="3" fill="#6b7790"/><circle cx="121" cy="114" r="3" fill="#6b7790"/><circle cx="130" cy="114" r="3" fill="#6b7790"/><circle cx="139" cy="114" r="3" fill="#6b7790"/><circle cx="148" cy="114" r="3" fill="#6b7790"/><circle cx="157" cy="114" r="3" fill="#6b7790"/><circle cx="166" cy="114" r="3" fill="#6b7790"/><circle cx="175" cy="114" r="3" fill="#6b7790"/><circle cx="184" cy="114" r="3" fill="#6b7790"/><circle cx="193" cy="114" r="3" fill="#6b7790"/><circle cx="202" cy="114" r="3" fill="#6b7790"/><circle cx="211" cy="114" r="3" fill="#6b7790"/><circle cx="220" cy="114" r="3" fill="#6b7790"/><circle cx="229" cy="114" r="3" fill="#6b7790"/><circle cx="238" cy="114" r="3" fill="#6b7790"/></svg><div><span class="ss">봄</span><h3>대릉원 돌담길</h3><p>고분 능선 사이로 목련 한 그루, 기와 담장 따라 벚꽃이 피는 길</p></div></li><li class="spot rv" style="--c:#eb8fb9"><svg viewBox="0 0 240 150" role="img" aria-label="첨성대 그림"><rect width="240" height="150" fill="url(#gsky)"/><rect y="128" width="240" height="22" fill="#a9cf98"/><path d="M10 132q3-24 7-30q2 14 1 30z" fill="#f3a6c8" opacity=".85"/><path d="M24 132q3-24 7-30q2 14 1 30z" fill="#eb8fb9" opacity=".85"/><path d="M40 132q3-24 7-30q2 14 1 30z" fill="#f3a6c8" opacity=".85"/><path d="M150 132q3-24 7-30q2 14 1 30z" fill="#eb8fb9" opacity=".85"/><path d="M166 132q3-24 7-30q2 14 1 30z" fill="#f3a6c8" opacity=".85"/><path d="M182 132q3-24 7-30q2 14 1 30z" fill="#eb8fb9" opacity=".85"/><path d="M198 132q3-24 7-30q2 14 1 30z" fill="#f3a6c8" opacity=".85"/><path d="M214 132q3-24 7-30q2 14 1 30z" fill="#eb8fb9" opacity=".85"/><path d="M56 132q3-24 7-30q2 14 1 30z" fill="#eb8fb9" opacity=".85"/><path d="M228 132q3-24 7-30q2 14 1 30z" fill="#f3a6c8" opacity=".85"/><path d="M90 132C94 110 108 84 107 62L105 56H135L133 62C132 84 146 110 150 132Z" fill="#dcc095"/><rect x="92.0" y="124" width="56.0" height="2.5" fill="#c4a678"/><rect x="93.6" y="114" width="52.8" height="2.5" fill="#c4a678"/><rect x="95.2" y="104" width="49.6" height="2.5" fill="#c4a678"/><rect x="96.8" y="94" width="46.4" height="2.5" fill="#c4a678"/><rect x="98.4" y="84" width="43.2" height="2.5" fill="#c4a678"/><rect x="100.0" y="74" width="40.0" height="2.5" fill="#c4a678"/><rect x="101.6" y="64" width="36.8" height="2.5" fill="#c4a678"/><rect x="102" y="46" width="36" height="10" fill="#c4a678"/><rect x="115" y="86" width="10" height="11" rx="1.5" fill="#6e5a42"/></svg><div><span class="ss">가을</span><h3>첨성대</h3><p>1,300년 넘게 그 자리. 가을이면 발치에 분홍빛 핑크뮬리가 번져요</p></div></li><li class="spot rv" style="--c:#e2a93b"><svg viewBox="0 0 240 150" role="img" aria-label="황리단길 그림"><rect width="240" height="150" fill="url(#gsky)"/><rect y="128" width="240" height="22" fill="#a9cf98"/><path d="M6 80Q30 82 40 76L46 66H114L120 76Q130 82 154 80L150 88H10Z" fill="#55627a"/><rect x="22" y="88" width="116" height="40" fill="#f6ead6"/><rect x="32" y="96" width="26" height="26" fill="#fff8e8" stroke="#c9a27a" stroke-width="2"/><rect x="68" y="96" width="26" height="32" fill="#a3714a"/><rect x="104" y="96" width="26" height="26" fill="#fff8e8" stroke="#c9a27a" stroke-width="2"/><rect x="58" y="70" width="44" height="12" rx="3" fill="#ffe14d"/><text x="80" y="79.5" font-size="8" font-weight="800" text-anchor="middle" fill="#1d1a24">CAFE</text><path d="M160 92Q178 94 186 88L190 80H226L230 88Q238 94 250 92V100H160Z" fill="#6b7790"/><rect x="170" y="100" width="70" height="28" fill="#efe2cb"/><circle cx="196" cy="118" r="0" /><path d="M150 128V104" stroke="#7a5a3c" stroke-width="4"/><circle cx="150" cy="98" r="10" fill="#7fb486"/></svg><div><span class="ss">사계절</span><h3>황리단길</h3><p>한옥 카페가 이어지는 골목. 경주 8색 팝업을 연 바질 카페도 여기 있어요</p></div></li><li class="spot rv" style="--c:#c4472f"><svg viewBox="0 0 240 150" role="img" aria-label="월정교 그림"><rect width="240" height="150" fill="url(#gdusk)"/><rect y="104" width="240" height="46" fill="#7fa8d8"/><path d="M0 104h240" stroke="#a9c7ea" stroke-width="2"/><rect x="20" y="78" width="200" height="12" fill="#a3714a"/><rect x="30" y="90" width="8" height="18" fill="#6e5a42"/><rect x="70" y="90" width="8" height="18" fill="#6e5a42"/><rect x="110" y="90" width="8" height="18" fill="#6e5a42"/><rect x="150" y="90" width="8" height="18" fill="#6e5a42"/><rect x="190" y="90" width="8" height="18" fill="#6e5a42"/><path d="M14 66Q40 68 48 60H192Q200 68 226 66L222 74H18Z" fill="#55627a"/><rect x="40" y="74" width="160" height="4" fill="#c4472f"/><path d="M94 50Q110 52 114 44H126Q130 52 146 50L142 58H98Z" fill="#3f4a60"/><rect x="104" y="58" width="32" height="8" fill="#c4472f"/><circle cx="36" cy="84" r="2.5" fill="#ffd66b"/><circle cx="58" cy="84" r="2.5" fill="#ffd66b"/><circle cx="80" cy="84" r="2.5" fill="#ffd66b"/><circle cx="102" cy="84" r="2.5" fill="#ffd66b"/><circle cx="124" cy="84" r="2.5" fill="#ffd66b"/><circle cx="146" cy="84" r="2.5" fill="#ffd66b"/><circle cx="168" cy="84" r="2.5" fill="#ffd66b"/><circle cx="190" cy="84" r="2.5" fill="#ffd66b"/><g opacity=".45"><rect x="20" y="112" width="200" height="6" fill="#ffd66b"/><rect x="40" y="122" width="160" height="3" fill="#ffd66b"/></g></svg><div><span class="ss">밤</span><h3>월정교</h3><p>교촌마을 옆 남천 위 누각 다리. 해 지면 불이 켜져 물 위에 비쳐요</p></div></li><li class="spot rv" style="--c:#2f5bff"><svg viewBox="0 0 240 150" role="img" aria-label="동궁과 월지 그림"><rect width="240" height="150" fill="url(#gdusk)"/><rect y="96" width="240" height="54" fill="#6f9fd6"/><path d="M0 96Q60 90 120 96T240 94V100H0Z" fill="#5f8f5a"/><path d="M60 64Q86 66 94 58H146Q154 66 180 64L176 72H64Z" fill="#55627a"/><rect x="74" y="72" width="92" height="18" fill="#c4472f"/><rect x="80" y="76" width="16" height="10" fill="#ffd66b"/><rect x="112" y="76" width="16" height="10" fill="#ffd66b"/><rect x="144" y="76" width="16" height="10" fill="#ffd66b"/><rect x="70" y="90" width="100" height="6" fill="#a3714a"/><g opacity=".4" transform="translate(0 192) scale(1 -1)"><path d="M60 64Q86 66 94 58H146Q154 66 180 64L176 72H64Z" fill="#55627a"/><rect x="74" y="72" width="92" height="18" fill="#c4472f"/><rect x="80" y="76" width="16" height="10" fill="#ffd66b"/><rect x="112" y="76" width="16" height="10" fill="#ffd66b"/><rect x="144" y="76" width="16" height="10" fill="#ffd66b"/></g></svg><div><span class="ss">밤</span><h3>동궁과 월지</h3><p>연못에 누각이 거꾸로 비치는 경주 야경 명소</p></div></li><li class="spot rv" style="--c:#1f6b5c"><svg viewBox="0 0 240 150" role="img" aria-label="보문호 그림"><rect width="240" height="150" fill="url(#gsky)"/><path d="M0 92Q80 70 160 86T240 80V150H0Z" fill="#b9d7c1"/><path d="M0 104Q120 96 240 104V150H0Z" fill="#8fc0e8"/><path d="M0 118Q120 112 240 120" stroke="#cfe6f8" stroke-width="3" fill="none"/><path d="M20 104V90" stroke="#7a5a3c" stroke-width="3"/><circle cx="20" cy="78" r="13" fill="#f7c6d4"/><circle cx="13" cy="83" r="8" fill="#fde3ea"/><path d="M56 104V82" stroke="#7a5a3c" stroke-width="3"/><circle cx="56" cy="70" r="13" fill="#f7c6d4"/><circle cx="49" cy="75" r="8" fill="#fde3ea"/><path d="M196 104V86" stroke="#7a5a3c" stroke-width="3"/><circle cx="196" cy="74" r="13" fill="#f7c6d4"/><circle cx="189" cy="79" r="8" fill="#fde3ea"/><path d="M228 104V82" stroke="#7a5a3c" stroke-width="3"/><circle cx="228" cy="70" r="13" fill="#f7c6d4"/><circle cx="221" cy="75" r="8" fill="#fde3ea"/><path d="M120 112l6-6 6 6z" fill="#fff"/><rect x="117" y="112" width="18" height="4" rx="2" fill="#fff"/></svg><div><span class="ss">봄</span><h3>보문호</h3><p>호수를 따라 벚꽃길이 길게 이어지는 산책 코스</p></div></li></ul>
+    <ul class="spots"><li class="spot rv" style="--c:#f3a6c8"><div><span class="ss">봄</span><h3>대릉원 돌담길</h3><p>고분 능선 사이로 목련 한 그루, 기와 담장 따라 벚꽃이 피는 길</p></div></li><li class="spot rv" style="--c:#eb8fb9"><div><span class="ss">가을</span><h3>첨성대</h3><p>1,300년 넘게 그 자리. 가을이면 발치에 분홍빛 핑크뮬리가 번져요</p></div></li><li class="spot rv" style="--c:#e2a93b"><div><span class="ss">사계절</span><h3>황리단길</h3><p>한옥 카페가 이어지는 골목. 경주 8색 팝업을 연 바질 카페도 여기 있어요</p></div></li><li class="spot rv" style="--c:#c4472f"><div><span class="ss">밤</span><h3>월정교</h3><p>교촌마을 옆 남천 위 누각 다리. 해 지면 불이 켜져 물 위에 비쳐요</p></div></li><li class="spot rv" style="--c:#2f5bff"><div><span class="ss">밤</span><h3>동궁과 월지</h3><p>연못에 누각이 거꾸로 비치는 경주 야경 명소</p></div></li><li class="spot rv" style="--c:#1f6b5c"><div><span class="ss">봄</span><h3>보문호</h3><p>호수를 따라 벚꽃길이 길게 이어지는 산책 코스</p></div></li></ul>
   </div>
 </section>
 <section class="sec archive" id="archive">
-  <div class="ev-peek" aria-hidden="true"><img src="assets/brand/c4-sun.svg" width="400" height="440" alt=""><p>다음 행사도<br>준비 중!</p></div>
+  <div class="ev-peek" aria-hidden="true"><img src="assets/brand/xmas/c4-sun.svg" width="400" height="440" alt=""><p>다음 행사도<br>준비 중!</p></div>
   <div class="wrap">
     <div class="head rv">
       <div>
@@ -1182,7 +1228,6 @@ body::before{background:#d6ecff}
 </main>
 
 <footer class="foot">
-  <div class="foot-sky" aria-hidden="true"><svg><use href="#sky"/></svg></div>
   <div class="wrap">
     <p class="foot-big" aria-hidden="true">CHEONGBORI</p>
     <div class="foot-top">
@@ -1444,7 +1489,7 @@ body::before{background:#d6ecff}
     tEl.textContent = cur.dataset.title; sEl.textContent = cur.dataset.sub; iEl.textContent = cur.dataset.info; go.textContent = cur.dataset.btn;
     if (cur.dataset.col) cfSec.style.setProperty('--act', cur.dataset.col);
     if (cur.dataset.ch && buddy) {
-      buddyImg.src = 'assets/brand/' + cur.dataset.ch + '.svg';
+      buddyImg.src = 'assets/brand/xmas/' + cur.dataset.ch + '.svg';
       buddySay.textContent = cur.dataset.say;
       buddy.classList.remove('pop'); void buddy.offsetWidth; buddy.classList.add('pop');
     }
@@ -1537,11 +1582,13 @@ body::before{background:#d6ecff}
 
   /* 계절 따라: 봄 벚꽃잎, 가을 은행잎, 겨울 눈 */
   const mon = kst.getUTCMonth() + 1;
-  const season = mon >= 3 && mon <= 5 ? 'spring' : mon >= 9 && mon <= 11 ? 'autumn' : (mon === 12 || mon <= 2) ? 'winter' : '';
+  const day = kst.getUTCDate();
+  const season = (mon === 11 && day >= 15) || mon === 12 || mon <= 2 ? 'winter' : mon >= 3 && mon <= 5 ? 'spring' : mon >= 9 && mon <= 11 ? 'autumn' : '';
   const fall = $('#fall');
   if (season && fall && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     fall.className = 'fall ' + season;
-    for (let k = 0; k < 16; k++) {
+    const count = season === 'winter' ? 46 : 16;
+    for (let k = 0; k < count; k++) {
       const leaf = document.createElement('i');
       leaf.style.left = (Math.random() * 100) + '%';
       leaf.style.setProperty('--dx', (Math.random() * 160 - 60) + 'px');
