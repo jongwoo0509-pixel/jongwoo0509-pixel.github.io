@@ -1404,7 +1404,7 @@ body::before{background:#d6ecff}
             return;
           }
           if (/activat/i.test(String(res.message || ''))) {
-            setStatus(status, '신청서 받는 메일 인증이 아직 안 됐어요. 아래 방법으로 보내 주세요.', true);
+            setStatus(status, '지금은 신청서가 바로 접수되지 않아요. 아래 방법으로 보내 주시면 똑같이 접수돼요.', true);
           }
           showFallback(form, data);
         })
